@@ -1,0 +1,87 @@
+What is java?
+
+java is a programming language and platform
+java is high level robust(memory management) secure virus free object oriented programming language
+
+platform: any hardware or software environment in which a program run is known as platform
+
+since java has its own runtime environment (JRE) and Application interface (API) it is called platform
+
+types of java applications
+
+standalone 
+    desktop /windows based applications AWT and Swing are used in java to creating standalone applications
+    AWT Abstract windows tool kit
+
+
+Web applications
+    an applications that runs on server side and create dynamic page is called web applications
+
+    following are the tecnologies used to create web applications
+
+    Servlet: A Java class that runs on a server, receives a request from the browser, and sends back a response. It's the base of all Java web apps.
+
+    JSP (JavaServer Pages): An HTML page with Java code inside, used to create dynamic pages. It's an older way of building the view (UI).
+
+    JSF (JavaServer Faces): A framework that builds web pages from ready-made UI components like buttons and forms. Mostly found in old enterprise apps.
+
+    Struts: One of the first MVC frameworks for Java web apps. It's rarely used for new projects now.
+    
+    Wicket: A component-based framework where each page is a Java class paired with an HTML file. It's still maintained, but not widely used.
+
+    Spring / Spring Boot: The most popular modern Java framework. Spring Boot makes setup quick and comes with a built-in server. It's the industry standard today.
+
+    Tomcat: A server that runs Java web apps (Servlets and JSP). Spring Boot includes it by default.
+
+    JDBC: Connects Java to a database to save and fetch data.
+
+    MVC (Model–View–Controller): A design pattern that splits an app into data (Model), UI (View), and logic (Controller). Most Java web frameworks follow it.
+
+Enterprice application
+    an application that is in nature such as banking application it has the advantage of high level security, network load balancing in java, EJB enterprice java beans used for creating enterprice applications
+
+
+Mobile applications
+    application that is created for mobile devices Android and javame are used for creating mobile applications
+
+    Android studio
+    Kotlin aslo used to create apps
+
+    others are also there like Next js, flutter dart, go
+    etc
+
+
+Features: also known as buzzwords
+    simple
+    object oriented
+    platform independant
+    secure
+    robust(memory management)
+    dynamic
+    interpreted  and compiled
+    multithreaded
+    distributed and high performance
+    portable
+
+
+JVM
+java vertual machine
+
+java code .java file ->Loads in compile it checks for syntax & convert to .class file -> .class files starts JVM 
+
+
+java have no self editor ans self comiler we can use any editor and command prompt to run it
+to compile we use javac
+to run we use java
+under bin/ folder
+
+syntax
+
+class YourClassName {
+
+    public static void main(String args[]){
+        System.out.println("Ki haal ba!");
+    }
+}
+
+
