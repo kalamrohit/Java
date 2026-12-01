@@ -1,0 +1,92 @@
+# ===========================
+# Java compiled output
+# ===========================
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+
+# Plain javac / generic build folders
+bin/
+out/
+build/
+target/
+
+# ===========================
+# Maven
+# ===========================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+.mvn/timing.properties
+# Keep the Maven wrapper jar so students can run ./mvnw
+!.mvn/wrapper/maven-wrapper.jar
+
+# ===========================
+# Gradle
+# ===========================
+.gradle/
+build/
+# Keep the Gradle wrapper jar so students can run ./gradlew
+!gradle/wrapper/gradle-wrapper.jar
+
+# ===========================
+# IntelliJ IDEA
+# ===========================
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# ===========================
+# Eclipse
+# ===========================
+.classpath
+.project
+.settings/
+.metadata/
+
+# ===========================
+# VS Code
+# ===========================
+.vscode/
+
+# ===========================
+# NetBeans
+# ===========================
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# ===========================
+# Operating system junk
+# ===========================
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+
+# ===========================
+# Logs & temp files
+# ===========================
+*.log
+*.tmp
+*.swp
+
+# ===========================
+# Secrets — never publish these
+# ===========================
+.env
+*.env
+*.pem
+*.key
+application-local.properties
