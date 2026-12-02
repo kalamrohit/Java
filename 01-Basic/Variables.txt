@@ -1,0 +1,65 @@
+
+Variable:
+
+A variable is a name given to a memory location.
+It works like a container that stores data in a program.
+It is the basic unit of storage, and we use variables to represent and work with data.
+
+Example:
+int age = 20;
+
+Here, age is the variable name, int is its data type, and 20 is the value stored in it.
+
+1. According to all programming languages we cannot declare information directly, so variables are introduced. 
+
+2. In Java, a variable cannot be used to store data on its own. We must write its data type before the variable name.
+   Example: int marks = 85;
+
+4. Reusable: Once a value is stored in a variable, we can use it again and again in the program.
+
+    Syntax
+
+    Datatype variableName = value/Data/constant/info/expression/anotherVariable;
+
+
+Types of variables
+
+Local Variable:
+
+    A variable declared inside a method body or as a method parameter.
+    Its scope is only within that method.
+    It is a temporary variable. It is created when the method starts and removed when the method ends.
+    It has no default value, so it must be given a value before use.
+
+    Example:
+    void show() {
+        int x = 10;   // local variable
+        System.out.println(x);
+    }
+
+Instance Variable:
+A variable declared inside the class but outside any method, without the static keyword.
+It is also called a field.
+It can be used in all methods of the class.
+Each object gets its own separate copy.
+It gets a default value (0, null, false) if not given one.
+
+Example:
+class Student {
+    String name;   // instance variable
+}
+
+
+Static Variable (Class Variable):
+A variable declared inside the class, outside any method, with the static keyword.
+It cannot be a local variable.
+Only one copy exists, and it is shared by all objects of the class.
+It can be accessed using the class name.
+
+Example:
+class Student {
+    static String college = "ABC College";   // static variable
+}
+
+Access: Student.college
+
